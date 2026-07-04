@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☕ Chai Request</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad0c4,#a18cd1);
+}
+
+.card{
+    width:360px;
+    background:rgba(255,255,255,.2);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.mainCup{
+    font-size:75px;
+    animation:float 2s infinite;
+}
+
+h1{
+    color:white;
+    margin:10px 0;
+}
+
+p{
+    color:white;
+    margin:15px 0;
+    font-size:18px;
+}
+
+button{
+    border:none;
+    background:#6f4e37;
+    color:white;
+    padding:14px 35px;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#8b5e3c;
+}
+
+.hidden{
+    display:none;
+}
+
+.cups{
+    display:flex;
+    justify-content:space-around;
+    margin-top:25px;
+}
+
+.cupCard{
+    background:white;
+    width:120px;
+    padding:15px;
+    border-radius:20px;
+    animation:pop .6s;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.cupCard .emoji{
+    font-size:55px;
+}
+
+.cupCard h3{
+    color:#6f4e37;
+    margin-top:8px;
+}
+
+.thanks{
+    color:white;
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+}
+
+@keyframes pop{
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<div class="mainCup">☕</div>
+
+<h1>Hi Divya & Utkarsha ❤️</h1>
+
+<p>
+Friendship is sweeter with chai! 😊<br>
+Will you send me a cup of chai?
+</p>
+
+<button onclick="sendChai()">Send Chai ☕</button>
+
+<div id="result" class="hidden">
+
+<div class="thanks">🎉 Thank You! 🎉</div>
+
+<div class="cups">
+
+<div class="cupCard">
+<div class="emoji">☕</div>
+<h3>Divya</h3>
+</div>
+
+<div class="cupCard">
+<div class="emoji">☕</div>
+<h3>Utkarsha</h3>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+function sendChai(){
+    document.getElementById("result").style.display="block";
+}
+</script>
+
+</body>
+</html>
